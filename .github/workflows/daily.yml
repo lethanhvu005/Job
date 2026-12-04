@@ -1,0 +1,30 @@
+name: Daily Vancouver Job Search
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * *'
+      timezone: 'America/Vancouver'
+permissions:
+  contents: read
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Search and filter
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python crawler.py --out output
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vancouver-jobs-${{ github.run_number }}
+          path: output/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,13 @@
+{
+  "locations": ["Vancouver, BC, Canada", "Burnaby, BC, Canada", "North Vancouver, BC, Canada", "West Vancouver, BC, Canada"],
+  "keyword_groups": ["Analyst FP&A financial analyst", "Investment capital investor CFA", "quantitative researcher trading trader", "actuarial actuary", "PhD research researcher", "data science data scientist analytics", "artificial intelligence machine learning", "systems analyst technology manager", "CEO President Chief Executive Officer", "CIO Chief Information Officer CTO Chief Technology Officer", "CIO Chief Investment Officer CSO Chief Science Officer", "Chief AI Officer Chief Artificial Intelligence Officer"],
+  "title_keywords": ["analyst", "fp&a", "investment", "quantitative researcher", "data science", "data scientist", "cfa", "actuarial", "actuary", "phd", "research", "capital", "investor", "trading", "trader", "president", "ceo", "chief executive officer", "cio", "chief information officer", "chief investment officer", "cto", "chief technology officer", "cso", "chief science officer", "chief ai officer", "chief artificial intelligence officer", "analytics", "artificial intelligence", "finance", "financial analyst", "investment management", "machine learning", "systems analyst", "technology manager"],
+  "lookback_hours": 72,
+  "min_annual_cad": 60000,
+  "min_hourly_cad": 30,
+  "max_requests": 48,
+  "pages_per_query": 1,
+  "require_source": true,
+  "source_domains": ["indeed.com", "ca.indeed.com", "glassdoor.com", "glassdoor.ca"],
+  "allow_source_unknown_review": true
+}
